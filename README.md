@@ -1,0 +1,3 @@
+ - `terms.html` — Terms & Conditions page (English)
+ - `privacy.html` — Privacy Policy page (English)
+ - Play Store: https://play.google.com/store/apps/details?id=online.fitnessmatch
